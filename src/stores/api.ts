@@ -33,6 +33,7 @@ export const useApiStore = defineStore('api', () => {
       apiV1Data.value = response.data
       return response.data
     } catch (err: any) {
+      apiV1Data.value = null
       error.value = err.message || 'API V1 请求失败'
       throw err
     } finally {
@@ -48,6 +49,7 @@ export const useApiStore = defineStore('api', () => {
       apiV2Data.value = response.data
       return response.data
     } catch (err: any) {
+      apiV2Data.value = null
       error.value = err.message || 'API V2 请求失败'
       throw err
     } finally {
@@ -63,6 +65,7 @@ export const useApiStore = defineStore('api', () => {
       apiV3Data.value = response.data
       return response.data
     } catch (err: any) {
+      apiV3Data.value = null
       error.value = err.message || 'API V3 请求失败'
       throw err
     } finally {
