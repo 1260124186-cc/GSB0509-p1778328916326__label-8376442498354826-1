@@ -28,6 +28,7 @@ export const useApiStore = defineStore('api', () => {
   async function fetchApiV1() {
     loading.value = true
     error.value = null
+    apiV1Data.value = null
     try {
       const response: AxiosResponse<ApiResponse> = await apiV1.get('/test.json')
       apiV1Data.value = response.data
@@ -43,6 +44,7 @@ export const useApiStore = defineStore('api', () => {
   async function fetchApiV2() {
     loading.value = true
     error.value = null
+    apiV2Data.value = null
     try {
       const response: AxiosResponse<ApiResponse> = await apiV2.get('/test.json')
       apiV2Data.value = response.data
@@ -58,6 +60,7 @@ export const useApiStore = defineStore('api', () => {
   async function fetchApiV3() {
     loading.value = true
     error.value = null
+    apiV3Data.value = null
     try {
       const response: AxiosResponse<ApiResponse> = await apiV3.get('/test.json')
       apiV3Data.value = response.data
